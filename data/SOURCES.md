@@ -341,6 +341,26 @@ SeedBlink (2020) and a later EUR175K bridge round from ROCA X and
 Netopia Ventures -- funded, not bootstrapped.
 
 **Inconclusive, not added (needs further diligence before re-checking):**
+Flock Indonesia (Jakarta -- independent creative agency founded 2016
+by Ivan Hady Wibowo after leaving JWT Jakarta, now the holding company
+for a group incl. Maleo (social), Kokako (production), and OU Design
+(branding)) -- one 2016-era report describes Flock as set up to sit
+inside a tech community backed by East Ventures (a VC firm), a soft
+funding-adjacent signal never independently resolved either way; the
+group now sits under Future Creative Network (FCN), a larger
+600+-employee network, which further complicates treating it as a
+single founder-controlled company. No revenue or headcount figure
+found for Flock specifically (the 600+ figure is network-wide). Left
+out on both the unresolved VC-community signal and the now-complex
+group structure. The Bond (Latin America, HQ unstated -- talent/
+business-management agency for content creators, founded by partners
+Alejandra Martinez, Arantxa Lopez, and Jackeline Aguirre per a Forbes
+Mexico piece) -- the only coverage found is labeled sponsored content
+("Infomercial | Conteudo Patrocinado"), with no revenue, funding, or
+employee figures of any kind, and a name-collision risk (other,
+clearly-unrelated companies share the generic "Bond" name on
+Crunchbase). Left out on data-availability and source-reliability
+grounds.
 Upeo Talent Agency (Nairobi, Kenya -- East African talent management and
 creative consultancy founded 2016 by Mike Mutenyo, representing
 musicians, actors, and content creators across 10+ African markets) -- no
