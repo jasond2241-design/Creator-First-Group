@@ -254,6 +254,15 @@ the provenance record for every non-obvious number in the watchlist.
   Publer/Subscribr/Feedalpha elsewhere in this file.
 
 ### Excluded (verified funded or acquired)
+Social Soup (Melbourne, Australia -- influencer/creator marketing
+agency founded 2010 by Sharyn Smith, $6.16M revenue and 32 employees
+per SmartCompany's 2018 Smart50 listing) -- in 2022 Social Soup and
+sister company Pollinate formed an umbrella entity, The Influence
+Group, and ex-Dentsu/Mediabrands executive Henry Tajer took a
+disclosed "minority but significant" equity stake in that group while
+joining as CEO -- a real outside-capital event (the group was
+explicitly described as "well capitalised" at the time), not an
+aggregator error. Funded, not bootstrapped, since 2022.
 Bombayworks AB (Stockholm, Sweden -- digital agency, founded 2007,
 ~33-70 employees depending on source, SEK47.5M revenue FY2025
 ~$4.5M) -- multiple data aggregators (Latka-style sources, Bouncewatch,
