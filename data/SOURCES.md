@@ -369,7 +369,19 @@ Mexico piece) -- the only coverage found is labeled sponsored content
 employee figures of any kind, and a name-collision risk (other,
 clearly-unrelated companies share the generic "Bond" name on
 Crunchbase). Left out on data-availability and source-reliability
-grounds.
+grounds. WeTalkSound (Lagos, Nigeria -- media/creative agency and
+community spanning music, design, and events, co-founded 2016 by
+Dolapo Amusat with Dunsin Bankole as co-founder/head of operations,
+reaching 400K-500K followers across platforms) -- a direct founder
+quote ("We had no funding, so everything was bootstrapped") confirms
+bootstrapped origins, but a more recent profile has Bankole saying the
+company is "actively exploring investment from VCs with a track record
+in the creative industry" -- an active-fundraising signal, the same
+disqualifying pattern used for Publifyer/Influency.me elsewhere in
+this file, even though no round has closed yet. No revenue figure
+found either way. Left out on both the in-progress fundraising signal
+and the lack of financial data; worth rechecking only if it stays
+independent.
 Upeo Talent Agency (Nairobi, Kenya -- East African talent management and
 creative consultancy founded 2016 by Mike Mutenyo, representing
 musicians, actors, and content creators across 10+ African markets) -- no
