@@ -1045,6 +1045,19 @@ letter also references an earlier "investor" relationship -- funded
 and/or acquired twice over, no longer independent).
 
 **Inconclusive, not added (needs further diligence before re-checking):**
+Skalah (Colombia/US/Mexico -- AI-powered creator-monetization SaaS,
+positioned against Hotmart/Teachable/Kajabi, founded by Nicolas Gomez
+and Joan Carreno, who previously ran an academy called Socio
+Invisible that reportedly passed $1M-$2M in revenue before funding
+Skalah's build "without any external capital raise") -- every source
+found is the same outlet (Ecosistema Startup), republished across
+several near-identical articles with internally conflicting figures
+($1M vs $2M revenue, 20K vs 30K projected users) and no independent
+corroboration from Forbes/Portafolio/other Colombian press. The
+actual software product's "mass launch" is planned for July 2026 --
+i.e. still pre-revenue as a SaaS product at the time of this check.
+Left out on both single-source-reliability and product-not-yet-launched
+grounds; worth rechecking after launch if independent coverage appears.
 Boozt.io (Manila, Philippines -- creator-economy platform led by
 co-founder/CEO Jason Deniega, mission to enable Filipino creators to earn
 from their work) -- received a PHP4.1M (~$73K) DOST-PCIEERD government
@@ -2007,6 +2020,18 @@ surfaces.
   so left blank rather than guessed.
 
 ### Excluded (verified funded, acquired, or wrong category)
+Influur (Miami, US, Latina-founded -- two-sided creator-brand
+marketplace, co-founded ~2020 by Alessandra Angelini, Valeria
+Angelini, Paula Coleman, and Fefi Oliveira) -- GetLatka describes it
+as having grown to "$3.5M in revenue without raising any venture
+capital or outside funding," but independent press (TechCrunch,
+Tubefilter, RefreshMiami) confirms a $5M seed round in 2022 led by
+Point72 Ventures (with celebrity angels incl. Sofia Vergara and
+Thalia) and a $10M Series A in Nov 2024 from Point72 Ventures and
+HTwenty Capital, bringing total funding to $15M+ -- funded, not
+bootstrapped, another aggregator "no funding" claim proven wrong by
+independent verification, same pattern as Involve Asia/Bombayworks/
+Lafluence elsewhere in this file.
 Hoopygang (Milan, Italy -- AI-assisted influencer marketing/creative
 company founded 2017) -- confirmed funded via StartupItalia/Fortune
 Italia: raised a EUR1.25M round (Oct 2023) led by CDP Venture Capital
