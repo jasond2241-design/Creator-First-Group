@@ -839,6 +839,21 @@ entity-confusion grounds.
   threshold is wider than those precedent cases.
 
 ### Excluded (verified funded)
+Boksi (Helsinki, Finland -- influencer marketing/UGC/content-sourcing
+platform, founded 2018 by Lasse Laaksonen, Tomer Atzmon, Linus
+Lidgard, and Dan Lindholm) -- GetLatka describes it as having grown to
+"$7.2M in revenue without raising venture capital or outside funding,"
+but this is directly contradicted: a EUR1.2M round led by Trind
+Ventures (with Business Finland participating) was reported in 2020,
+followed by a EUR7M Series A in late 2022 (investors incl. Nexit
+Ventures, 3TS Capital Partners, Business Finland, Aikainen), per
+FinSMEs and CB Insights -- funded, not bootstrapped, another
+aggregator "no funding" claim proven wrong, same pattern as Influur/
+Lafluence/Bombayworks/Involve Asia elsewhere in this file. (Boksi
+itself has since acquired two influencer agencies, Monochrome in
+Finland and "the influencer GmbH" in Germany -- worth checking those
+names independently before assuming either is bootstrapped, since
+both are now owned by a VC-backed parent.)
 Lafluence (Czech Republic -- online influencer marketplace/platform
 connecting brands with influencers, founded 2017) -- GetLatka lists
 "$0 funding," but Czech business press (CC.cz, 2018) directly reports
