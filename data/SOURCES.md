@@ -2148,6 +2148,15 @@ Mas Land's corporate venture arm Living Lab Ventures (undisclosed
 amount) -- funded, not bootstrapped.
 
 **Inconclusive, not added (needs further diligence before re-checking):**
+Reveillon Creations (Kuala Lumpur, Malaysia -- talent management/
+livestreaming platform for Malaysian creators, licensing 3Z LIVE's
+Douyin livestreaming infrastructure, launched Sept 2026) -- it is a
+subsidiary of Reveillon Group, not a standalone independent company,
+so a single founder-controlled-entity check doesn't clearly apply;
+also brand new (40 talents signed, targeting 500 by year-end) with no
+revenue or funding figure found anywhere beyond press-release
+coverage. Left out on both the subsidiary-structure and
+too-new/no-financials grounds.
 AR Agency (Dublin, Ireland -- Ireland's first and largest influencer
 talent agency, 150+ creators, founded by Andrea Roche in 2013 as a
 branch of her Andrea Roche Model Agency, established 2010) -- press
