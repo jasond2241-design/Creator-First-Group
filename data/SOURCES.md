@@ -2035,6 +2035,12 @@ surfaces.
   so left blank rather than guessed.
 
 ### Excluded (verified funded, acquired, or wrong category)
+Make Influence (Denmark -- "first creators marketplace for
+performance driven influencer marketing," founders incl. Mads Zebis
+Andersen) -- acquired by Custimy in June 2023 (terms undisclosed);
+CB Insights separately lists a small funding round (~$70K) with
+investors incl. Custimy, Beyond Beta, and CVX Ventures -- acquired
+and funded, not bootstrapped.
 Influur (Miami, US, Latina-founded -- two-sided creator-brand
 marketplace, co-founded ~2020 by Alessandra Angelini, Valeria
 Angelini, Paula Coleman, and Fefi Oliveira) -- GetLatka describes it
@@ -2148,6 +2154,18 @@ Mas Land's corporate venture arm Living Lab Ventures (undisclosed
 amount) -- funded, not bootstrapped.
 
 **Inconclusive, not added (needs further diligence before re-checking):**
+Bloggers Delight (Copenhagen, Denmark -- influencer network/agency,
+"Denmark's largest network of bloggers," founded 2011 by Henrik
+Aamand Akselbo, confirmed active via Danish CVR registry #33582609,
+10 employees) -- no revenue figure found anywhere (only a vague "95%
+of revenue from digital advertising" quote, not an absolute number).
+A third-party aggregator (danskcvrapi.dk) listed "BORRE GROUP ApS" as
+a shareholder, but that entity traces to an unrelated Copenhagen
+management-consulting founder (Patrick Borre Hansen), so this is
+likely a data error rather than a real ownership link -- unresolved
+either way since the official CVR/Virk registry page returned a 403
+and couldn't be read directly. Left out on data-availability and
+unverifiable-ownership-claim grounds.
 Reveillon Creations (Kuala Lumpur, Malaysia -- talent management/
 livestreaming platform for Malaysian creators, licensing 3Z LIVE's
 Douyin livestreaming infrastructure, launched Sept 2026) -- it is a
