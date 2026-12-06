@@ -2035,6 +2035,11 @@ surfaces.
   so left blank rather than guessed.
 
 ### Excluded (verified funded, acquired, or wrong category)
+Creatory (Ho Chi Minh City, Vietnam -- talent management/influencer
+marketing/content production MCN, founded 2015 by CEO Jay Jin) -- a
+Dec 2019 Vietcetera profile reports the company had "recently bagged
+a new seven-digit round of funding" (amount/investors undisclosed) --
+funded, not bootstrapped.
 Make Influence (Denmark -- "first creators marketplace for
 performance driven influencer marketing," founders incl. Mads Zebis
 Andersen) -- acquired by Custimy in June 2023 (terms undisclosed);
