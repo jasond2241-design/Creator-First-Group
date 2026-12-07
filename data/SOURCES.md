@@ -517,6 +517,32 @@ entity-confusion grounds.
 
 ## Software
 
+- **Vidovo** (Boston, US) — https://vidovo.com — UGC (user-generated-
+  content) creator-marketplace platform connecting DTC/retail brands
+  with a vetted creator network (10,000+ creators, campaigns from
+  $10K) to produce ad content for paid social, founded July 2023 by
+  then-19-year-old Elijah Khasabo after an earlier failed "tech
+  agency" attempt. Multiple independent profiles (Starter Story direct
+  interview, Sept 2025; Black Enterprise, citing a Fortune revenue
+  projection; NetInfluencer; several podcasts) consistently describe
+  the company as bootstrapped and built by "focusing first on
+  creators instead of chasing investors" -- a repeated framing across
+  outlets, though none quote an explicit "declined VC" statement in
+  those exact words. This tool's own SEC EDGAR full-text search for
+  "Vidovo," "Vidovo Inc," and "Vidovo LLC" (Form D filter) returns
+  zero hits across all three name variants, consistent with no US
+  securities offering on record. Revenue figures are self-reported
+  and not fully consistent: Starter Story cites $83,333/month
+  alongside the founder's own forecast of "$1M in revenue" for the
+  year; a separate Fortune projection (via Black Enterprise)
+  independently cites a $1M milestone for 2025 -- two separately-
+  sourced figures converging on roughly the same ballpark, though
+  both below this watchlist's $5M threshold. Included given the
+  unusually consistent multi-source bootstrapped framing and
+  converging (if unaudited) revenue figures, consistent with the
+  sub-threshold-inclusion precedent used elsewhere (Publer, Feedalpha,
+  Selar, TuManag3r). No clean customers x arpu pair disclosed, so
+  those fields are left blank rather than guessed.
 - **Submagic** (Paris, France) — https://www.submagic.co — AI-powered
   video editing/auto-captioning SaaS for short-form video creators
   (YouTube Shorts, TikTok, Reels), founded May 2023 by David Zitoun
