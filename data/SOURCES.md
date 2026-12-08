@@ -513,7 +513,17 @@ threshold on its face), and two different CB Insights/VCBacked funding
 entries (a $0.4M pre-seed and a $800K seed) could not be confidently
 matched to this company versus a similarly-named, unrelated "WISHLYapp"
 community platform. Left out on both revenue-threshold and
-entity-confusion grounds.
+entity-confusion grounds. Khosh Fkra Media (Manama, Bahrain -- social
+media/content agency co-founded by Bader Almadaifa, Abdulla Ahmadi, and
+Wasan Yousif, started as a podcast about Bahraini entrepreneurs before
+pivoting into brand-deal/social-management work for banks, malls,
+restaurants, and startups; expanded to Qatar and recently Riyadh) -- an
+AGSIW profile covers the founders' origin story in detail but gives no
+revenue figure, employee count, or funding statement either way, and no
+company-registry filing was located for a Bahrain-registered entity under
+this name. Left out purely for lack of any financial data to evaluate,
+not a funding concern -- worth revisiting if a revenue figure or Bahrain
+commercial-registration record surfaces.
 
 ## Software
 
@@ -1083,7 +1093,14 @@ longer independent), Swapstack (newsletter ad network/monetization
 platform launched 2021 by Jake Schonberger -- acquired by On Deck in Apr
 2021, then acquired again by beehiiv in Sep 2023; a Swapstack investor
 letter also references an earlier "investor" relationship -- funded
-and/or acquired twice over, no longer independent).
+and/or acquired twice over, no longer independent), Uplodio (Athens,
+Greece -- AI-powered influencer-marketing automation platform, "Amy" AI
+influencer manager, founded early 2023 by three AUEB students Konstantinos
+Ketselidis, Konstantinos Lampropoulos, and Alexios Vasileiou) -- an AUEB
+case study and PitchBook both confirm a pre-seed round (~$158K, Dec 2024)
+led by Genesis Ventures with Endeavor Greece/ACEin angel participation --
+funded, not bootstrapped; also well below revenue threshold (4 employees
+per PitchBook, no revenue figure disclosed).
 
 **Inconclusive, not added (needs further diligence before re-checking):**
 Skalah (Colombia/US/Mexico -- AI-powered creator-monetization SaaS,
