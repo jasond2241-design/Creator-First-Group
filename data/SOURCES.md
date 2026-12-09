@@ -527,6 +527,40 @@ commercial-registration record surfaces.
 
 ## Software
 
+- **Postiz** (Hong Kong/Delaware, solo-founder) — https://postiz.com —
+  open-source AI-agentic social-media scheduling/publishing platform
+  (30+ channels, MCP server for AI-agent-driven posting, AI text/
+  image/video generation, analytics), founded by solo operator Nevo
+  David, open-sourced Sept 2024. Legal entities per postiz.com's own
+  Terms of Service: Gitroom Limited (Hong Kong) and Gitroom LLC
+  (Delaware), stated to be "under common ownership" -- read as the
+  founder's own holding structure (solo founder, no team, per every
+  source checked) rather than an external investor's entity, though
+  this wasn't independently traced the way UK/Spain PSC filings have
+  been elsewhere. An unusually well-documented, continuous 18+ month
+  public revenue trail directly from the founder's own dev.to/Indie
+  Hackers posts and third-party case studies: $700/mo, then $14.2K/mo
+  (2025), $21K MRR (Mar 2026), $80K (Apr 2026, ~$960K ARR per ARR
+  Club), $118K (Jun 2026), $145K MRR with "$2M ARR days away" (per
+  Superframeworks, announced Jul 2, 2026), $400K+ MRR (per ARR Club,
+  mid-Nov 2026), and two independent, closely-dated Nov 2026
+  convergent figures: ARR Club's "Postiz Hit $5M ARR, Adding $2M in a
+  Month, Fully Bootstrapped" (dated Nov 24, 2026) and Solo Business
+  Hub's Stripe-data-verified $446,739 MRR as of Nov 20, 2026 (=
+  ~$5.36M annualized). Every source consistently describes the
+  company as bootstrapped/solo-founder/no outside funding throughout,
+  though no single fetched page carries a direct founder quote using
+  the exact words "no VC" or "never raised" -- the strongest signal is
+  an 18-month continuous public revenue-blogging trail that never once
+  mentions a funding round. This tool's own SEC EDGAR full-text Form D
+  search for "Postiz," "Gitroom," "Gitroom LLC," and "Gitroom Limited"
+  returns zero hits across all four name variants. Over 13,000 paying
+  subscribers and 40,000+ GitHub stars per ARR Club (Nov 2026).
+  Included as the first watchlist entry whose own reported revenue
+  clears the $5M threshold outright (not a sub-threshold-precedent
+  case); no clean customers x arpu pair disclosed as a matched figure
+  (the $29/mo entry price is a starting tier, not a blended ARPU), so
+  those CSV fields are left blank rather than back-calculated.
 - **Vidovo** (Boston, US) — https://vidovo.com — UGC (user-generated-
   content) creator-marketplace platform connecting DTC/retail brands
   with a vetted creator network (10,000+ creators, campaigns from
@@ -875,6 +909,16 @@ commercial-registration record surfaces.
   threshold is wider than those precedent cases.
 
 ### Excluded (verified funded)
+inSTREAMLY (Warsaw, Poland -- live-streaming sponsorship/ad platform
+connecting brands with live-streaming creators, founded 2018-2019) --
+multiple independent sources (tech.eu, Business of Esports, European
+Gaming, ain.ua citing MamStartup) confirm a seed round of ~$250K led by
+SMOK Ventures (2020), a EUR1.1M seed led by Supernode Global (reported
+Apr 2021), and CB Insights lists a further Series A (Dec 2022, hub:raum)
+-- funded, not bootstrapped; surfaced during a Poland/Baltics software
+search, included for completeness since total-raised figures vary
+widely across trackers ($1.3M-$3.3M) but the funded status itself is
+consistent and well-corroborated.
 Boksi (Helsinki, Finland -- influencer marketing/UGC/content-sourcing
 platform, founded 2018 by Lasse Laaksonen, Tomer Atzmon, Linus
 Lidgard, and Dan Lindholm) -- GetLatka describes it as having grown to
