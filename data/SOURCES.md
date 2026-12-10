@@ -527,6 +527,30 @@ commercial-registration record surfaces.
 
 ## Software
 
+- **EzyCourse** (Sylhet, Bangladesh) — https://ezycourse.com —
+  course-hosting/creator-monetization SaaS platform (online courses,
+  memberships, digital/physical products, coaching, communities;
+  positioned against Kajabi/Thinkific), founded by Md Sadek Hossain,
+  development begun 2020 after frustration with existing course
+  platforms while trying to launch his own YouTube channel; initially
+  funded entirely by the founder's own Fiverr freelance income before
+  the product became self-sustaining. The Financial Express
+  (Bangladesh's dedicated English-language business daily, Aug 2025
+  profile) reports the company "bootstrapped... to seven figures
+  without a single dollar of outside funding," trailing-twelve-month
+  revenue having "crossed US$1.5 million" as of the article, and
+  1,800+ active creators on the platform. This watchlist's first
+  Bangladesh entry -- sourcing rests on a single dedicated-outlet
+  interview (no second independent corroborating article found; a
+  Dhaka Tribune piece that may be relevant 403'd on fetch), flagged
+  explicitly per this file's single-source caution, though the outlet
+  is a genuine business-news publication rather than a promotional
+  aggregator and the figures given are specific and internally
+  consistent. No US EDGAR entity found ("EzyCourse," "EzyCourse Inc,"
+  "EzyCourse LLC" all zero hits). Revenue (~$1.5M) is below the $5M
+  threshold; included on sub-threshold-inclusion precedent (Publer,
+  Feedalpha, Selar, TuManag3r, Vidovo). No clean customers x arpu pair
+  disclosed, so those fields are left blank rather than guessed.
 - **Postiz** (Hong Kong/Delaware, solo-founder) — https://postiz.com —
   open-source AI-agentic social-media scheduling/publishing platform
   (30+ channels, MCP server for AI-agent-driven posting, AI text/
