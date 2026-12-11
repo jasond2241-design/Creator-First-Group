@@ -523,7 +523,28 @@ revenue figure, employee count, or funding statement either way, and no
 company-registry filing was located for a Bahrain-registered entity under
 this name. Left out purely for lack of any financial data to evaluate,
 not a funding concern -- worth revisiting if a revenue figure or Bahrain
-commercial-registration record surfaces.
+commercial-registration record surfaces. Creator Match (US, city/state
+unstated -- B2B creator-marketing agency placing LinkedIn/B2B creators
+with brands incl. Anthropic, Notion, HubSpot, founded ~June 2024 by AJ
+Eckstein after leaving Accenture) -- a HubSpot founder-profile piece
+headlines it as "bootstrapping... to eight figures in spend" and notes
+Eckstein "didn't pay himself a salary for the first year," but the body
+never states "no investors" or "bootstrapped" outright, and gives no
+company revenue/fee figure at all -- only spend facilitated ("$1M in
+LinkedIn creator payouts" in a week) and a team size ("more than 40" in
+two years), neither of which is revenue. No legal entity name or HQ
+location found, so no state-registry or EDGAR check was possible. Left
+out for lack of any real revenue figure or a clean bootstrapped
+statement, not a funding concern -- same data-reliability gap as
+Creatorbuzz elsewhere in this file. Unlocked Branding Group (US/UK/
+Netherlands/UAE presence -- influencer-marketing/branding agency
+founded by Jessica Henig, ~7 years old, women-owned) -- an Influencity
+editorial says it expanded into multiple markets "without relying on
+external investment," but no revenue figure, employee count, or legal
+entity name was found anywhere searched (name collisions with several
+unrelated "Unlock(ed)"-named companies on ZoomInfo/Latka/Dealroom
+complicated the search further). Left out for lack of any financial
+data to evaluate.
 
 ## Software
 
