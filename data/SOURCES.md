@@ -544,7 +544,15 @@ external investment," but no revenue figure, employee count, or legal
 entity name was found anywhere searched (name collisions with several
 unrelated "Unlock(ed)"-named companies on ZoomInfo/Latka/Dealroom
 complicated the search further). Left out for lack of any financial
-data to evaluate.
+data to evaluate. The Arab Influencer Agency (Dubai, UAE -- MENA
+talent/influencer agency founded 2022 by CEO Imane Hmile, described as
+focusing on marketing strategy and measurable outcomes rather than
+traditional bookings/fees) -- the only financial data found is from a
+single data-aggregator (Prospeo): ~$171K estimated annual revenue,
+1-10 employees, and a "never raised funding" claim, none of which is a
+company disclosure or independently corroborated. Left out on both
+revenue-threshold (well below $5M even if the estimate is roughly
+right) and single-weak-aggregator-sourcing grounds.
 
 ## Software
 
@@ -954,6 +962,17 @@ data to evaluate.
   threshold is wider than those precedent cases.
 
 ### Excluded (verified funded)
+CreatorDB (Taiwan -- influencer database/API and AI-powered influencer-
+marketing platform, founded 2019-2021 depending on tracker) -- Taiwan
+News had described it as "completely bootstrapped" (pre-2025), but
+multiple independent sources (ContentGrip, Pulse2, BusinessWire,
+CB Insights, PitchBook) confirm an oversubscribed ~$4.67-4.85M Series A
+closed Sept 2025 with investors including Pegatron, Taiwan's National
+Development Fund, Meimaii, Acorn Pacific Ventures, and 500 Global --
+funded, not bootstrapped; another case of an older "bootstrapped"
+characterization made stale by a subsequent round, surfaced during a
+Taiwan/Hong Kong agency search (the company itself blends a database/
+SaaS product with agency services).
 inSTREAMLY (Warsaw, Poland -- live-streaming sponsorship/ad platform
 connecting brands with live-streaming creators, founded 2018-2019) --
 multiple independent sources (tech.eu, Business of Esports, European
@@ -2167,6 +2186,14 @@ surfaces.
   so left blank rather than guessed.
 
 ### Excluded (verified funded, acquired, or wrong category)
+X10 Media (Singapore -- influencer-marketing/talent agency founded 2016
+by Sky Lim, starting with S$20,000 capital and grown to seven-figure
+revenue per a Yahoo/Malaysia profile) -- marketing-interactive.com
+reports a stake acquisition by digital brand consultancy 8traordinary,
+and the company was fully acquired by TheSmartLocal (TSL) Media Group
+in March 2024 (Lim now serves as Regional Business Director for the
+group) -- a "was independent, since acquired" case like SocialPilot/
+Uscreen/Make Influence elsewhere in this file, no longer independent.
 Creatory (Ho Chi Minh City, Vietnam -- talent management/influencer
 marketing/content production MCN, founded 2015 by CEO Jay Jin) -- a
 Dec 2019 Vietcetera profile reports the company had "recently bagged
