@@ -1663,6 +1663,24 @@ tech-innovation foundation) as investor, and headcount (~3) and revenue
 regardless -- small, likely-funded, and effectively defunct-scale.
 
 ### Excluded (verified funded or acquired)
+MobAvenue (India -- madtech/ad-tech agency and DSP/SSP platform,
+founded 2017 by Tejas Rathod and Kunal Kothari, Ishank Joshi joined as
+CEO/cofounder 2020) -- multiple sources (the company's own About page,
+Inc42 BrandLabs, a direct Tejas Rathod quote) describe it as a
+long-running bootstrapped company, and its $40M+ cumulative revenue
+claim (since 2017) was itself promising, but the operating entity
+"Mobavenue Media Private Limited" was 100% acquired by publicly listed
+"Mobavenue AI Tech Limited" (BSE: 539682) for Rs 59.68 crore (~$7M)
+via a share purchase agreement dated Sept 3, 2025 -- no longer an
+independent private company; it now operates as a subsidiary of a
+listed entity with its own disclosed quarterly financials. A "was
+bootstrapped, since acquired/went public" case like SocialPilot/
+Uscreen/X10 Media elsewhere in this file. (Separately, the sourcing
+for the original bootstrapped claim itself was mixed -- the main
+Inc42 piece is BrandLabs-labeled sponsored content with no direct
+founder funding quote, though a Tejas Rathod quote found via a
+follow-up search was more direct -- but the subsequent acquisition
+makes that moot either way.)
 Ecomobi (Ho Chi Minh City, Vietnam -- affiliate marketing/UGC and
 TikTok Shop agency platform, clients incl. L'Oreal, Unilever, P&G;
 Lazada SEA "Affiliate of the Year" 2024) -- the company's own timeline
