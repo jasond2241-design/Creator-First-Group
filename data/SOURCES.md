@@ -552,7 +552,19 @@ single data-aggregator (Prospeo): ~$171K estimated annual revenue,
 1-10 employees, and a "never raised funding" claim, none of which is a
 company disclosure or independently corroborated. Left out on both
 revenue-threshold (well below $5M even if the estimate is roughly
-right) and single-weak-aggregator-sourcing grounds.
+right) and single-weak-aggregator-sourcing grounds. Stay Viral (San
+Diego, US -- TikTok Shop creator-coaching program + agency division +
+proprietary brand-marketplace app, co-founded by Ryan Rigney and a
+creator known only as "Michael") -- the only source found is a single
+company-supplied press release (IPS News/Evertise, Mar 2026) stating
+the founders "co-founded Stay Viral without outside funding or
+investors," but it gives no actual company revenue/fee figure (the
+"$20M in tracked TikTok Shop sales" and "$500K/month... for partner
+brands" figures are client GMV/brand revenue, not Stay Viral's own
+income), no legal entity name, founding date, or team size. Left out
+for lack of any real financial data or independent sourcing -- same
+promotional-single-source gap as Creator Match/Unlocked Branding
+Group elsewhere in this file.
 
 ## Software
 
