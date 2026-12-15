@@ -1279,6 +1279,36 @@ probably too small on the metric this watchlist actually requires.
 
 ## Performance marketing
 
+- **Multiply** (fully remote, 13 countries, no single confirmed HQ) —
+  https://multiply.marketing — creative-performance marketing agency
+  for fintech and AI companies, founded 2020 by CEO Josh (Joshua)
+  Kalms and a co-founder. Two syndicated founder-profile outlets
+  (Market Realist, Sept 2026; Distractify, Aug 2026 -- both carry
+  "Source/Courtesy of Multiply" image credits, likely company-supplied
+  rather than independent reporting) quote Kalms directly: "With no
+  funding, no clients, and no safety net, we had to build from the
+  work we could win and deliver," describing the company as launched
+  "with no outside capital" and "remaining entirely bootstrapped" six
+  years on. Notable clients: Visa, Ramp, Scale AI, HackerRank, Monzo,
+  Emirates NBD, 10+ unicorns, 40+ Y Combinator companies. Revenue
+  reported two ways: a cumulative "$15 million... since launch"
+  (2020-2026, not annual) per the founder profiles, and a separate
+  GetLatka estimate of $4.1M specifically for 2025 with ~37 employees
+  and $0 funding -- here the aggregator estimate corroborates rather
+  than contradicts the founder-sourced claim (unlike several other
+  aggregator "no funding" claims elsewhere in this file that were
+  proven wrong), though it remains unaudited. IMPORTANT: a second,
+  unrelated, VC-funded company is also named "Multiply" (founders Matt
+  Jayson/Ashish Warty, $9.5M raised from Mayfield, Mar 2026, an
+  AI-native B2B media agency) -- this entry is specifically the Kalms/
+  multiply.marketing entity, confirmed via its distinct domain; future
+  checks should not conflate the two. No EDGAR check was run given the
+  unclear country of incorporation and the generic, collision-prone
+  name. Revenue (~$4.1M per the one non-promotional estimate) is below
+  the $5M threshold; included on sub-threshold-inclusion precedent
+  given the direct founder quote and corroborating third-party
+  estimate. No clean managed_ad_spend/fee_rate pair disclosed, so
+  those fields are left blank.
 - **Go Places** (London, UK) — https://goplaces.io — TikTok Shop/
   social commerce agency (live shopping production studios, paid
   social, affiliate-style creator commerce infrastructure for
