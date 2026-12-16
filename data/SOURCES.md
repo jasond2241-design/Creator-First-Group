@@ -564,7 +564,15 @@ brands" figures are client GMV/brand revenue, not Stay Viral's own
 income), no legal entity name, founding date, or team size. Left out
 for lack of any real financial data or independent sourcing -- same
 promotional-single-source gap as Creator Match/Unlocked Branding
-Group elsewhere in this file.
+Group elsewhere in this file. Expand Co-Lab (US -- creator-led
+influencer-marketing agency/consultancy, does not represent talent or
+take creator commissions, works with a creator group on consulting/
+ideation instead, founded by Natalie Marshall aka "Corporate Natalie,"
+launched per an April 2026 Fortune profile) -- Fortune reports Marshall
+"declined to share revenue or income," and no funding/bootstrapped
+statement either way was found in any source; a secondary aggregator's
+3-staff figure is unverified. Left out for lack of any financial data
+to evaluate, not a funding concern.
 
 ## Software
 
