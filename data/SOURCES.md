@@ -36,6 +36,29 @@ the provenance record for every non-obvious number in the watchlist.
 
 ## Brand/social agencies
 
+- **EYC** (London, UK) — https://eycltd.com — 360-degree creative
+  management agency connecting rising-star social media influencers
+  with brands (global client base incl. Louis Vuitton, Prada, Dior,
+  Bentley, Samsung, Burberry, Warner Music -- the Warner tie-up
+  launched an EYC Records music imprint), founded 2018 by CEO Cora
+  Delaney. Verified via UK Companies House: legal entity EYC
+  MANAGEMENT LIMITED (#11152508, incorporated 16 Jan 2018),
+  persons-with-significant-control filing shows exactly three PSCs,
+  all individuals -- Cora Delaney (>25-50% shares, 75%+ voting rights,
+  right to appoint/remove directors, PSC since incorporation) and
+  Michael Pearce/Alan Foot (each >25-50% shares, added as PSCs 1 Jul
+  2024, apparently new personal co-owners rather than an institutional
+  investor) -- no corporate or institutional controller at any point.
+  A Business Insider profile (document-verified by the outlet) reports
+  the company "netted more than $1 million in revenue" in 2021 with 13
+  full-time employees; no explicit bootstrapped quote found, but no
+  funding round, investor, or acquisition was found anywhere searched
+  either, including a specific check around the 2024 PSC change.
+  CAUTION: a separate, unrelated company is also named "EYC Limited"
+  (a retail-analytics firm, merged with Aldata in 2012 to form Symphony
+  EYC, since SymphonyAI-backed) -- this entry is specifically Cora
+  Delaney's EYC MANAGEMENT LIMITED (eycltd.com/company #11152508); do
+  not conflate the two in any future check.
 - **Billion Dollar Boy** — https://www.billiondollarboy.com — "grown as an
   independent, cash-generative business without a full institutional
   venture-capital track" — https://everything-pr.com/billion-dollar-boy-the-independent-influencer-agency-category-leader
