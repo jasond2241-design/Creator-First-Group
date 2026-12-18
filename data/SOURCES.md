@@ -36,6 +36,31 @@ the provenance record for every non-obvious number in the watchlist.
 
 ## Brand/social agencies
 
+- **Mad Influence** (Noida, India, with Mumbai + Dubai/UAE offices) —
+  https://madinfluence.com — influencer marketing/creator agency founded
+  2018 by CEO Gautam Madhavan; official TikTok agency partner in India,
+  10,000+ campaigns, MENA operations launched from Dubai in 2021.
+  Multiple independent outlets (YourStory 2019, YourStory 2023 MENA
+  piece, Storyboard18's "Influencer Marketing Mavericks" profile)
+  consistently and explicitly call the company bootstrapped/self-funded
+  -- "Completely bootstrapped since its inception," Madhavan starting it
+  with a Rs 1 lakh loan from friends and family. One later YourStory
+  figure (Rs 4.5 crore initial investment) could not be reconciled with
+  the Rs 1 lakh accounts and may describe a different entity or scope,
+  but no source found contradicts the no-institutional-funding claim.
+  No funding round, investor, or Crunchbase/CB Insights profile found
+  despite multiple targeted searches (a CB Insights "MAD" hit belongs to
+  an unrelated company). Attempted a registry-tier cross-check of the
+  reported parent entity, Dutch Vibration Solutions Private Limited, via
+  Zauba Corp and Tofler (India MCA-data mirrors), but both blocked
+  automated access (403 Forbidden) -- could not independently confirm
+  shareholding, so this entry rests on the corroborated-press-statement
+  tier rather than a registry tier. Headcount (60 in a 2022 report,
+  ~57 combined India+Dubai per a 2023 piece) and revenue (Rs 50-55
+  lakh/month in 2019; a 2023 figure of ~$100K/month is average deal
+  size, not total revenue) are both too stale/inconsistent to use, so
+  left blank rather than guessed at a current value.
+
 - **EYC** (London, UK) — https://eycltd.com — 360-degree creative
   management agency connecting rising-star social media influencers
   with brands (global client base incl. Louis Vuitton, Prada, Dior,
@@ -2296,6 +2321,16 @@ Andersen) -- acquired by Custimy in June 2023 (terms undisclosed);
 CB Insights separately lists a small funding round (~$70K) with
 investors incl. Custimy, Beyond Beta, and CVX Ventures -- acquired
 and funded, not bootstrapped.
+Zanahoria Azul (Miami -- influencer talent management agency focused on
+US Hispanic/LatAm creators and brands, operating across the US, Mexico,
+and Colombia) -- a 24-7pressrelease.com announcement dated April 2026
+reports 617 Collective (a holding company that invests in founder-led
+creative/marketing/talent agencies in the creator economy) acquired the
+agency; no prior funding history found and the release frames this as a
+"partner-holdco" capital/operational-support deal rather than a sale to
+a VC, but it is no longer an independent company -- a "was independent,
+since acquired" case like X10 Media/SocialPilot/Uscreen/Make Influence
+elsewhere in this file.
 Influur (Miami, US, Latina-founded -- two-sided creator-brand
 marketplace, co-founded ~2020 by Alessandra Angelini, Valeria
 Angelini, Paula Coleman, and Fefi Oliveira) -- GetLatka describes it
