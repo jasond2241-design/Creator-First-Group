@@ -2043,6 +2043,29 @@ surfaces.
 
 ## Talent management
 
+- **Blogapalooza** (Taguig City, Philippines) —
+  https://blogapalooza.ph — influencer marketing company (legal entity
+  Blogapalooza Inc. per a Bossjob company listing), founded as an
+  industry event in 2011 and formally incorporated in 2015, run by
+  solo founder/CEO Ace Gapuz (original founders reportedly handed over
+  all company assets to her in 2015 per Adobo Magazine); offers
+  influencer marketing, content production, and a talent management
+  division, BX Talent Management, representing a network described as
+  50,000+ content creators across the Philippines. A Net Influencer
+  profile (July 2025, an established creator-economy trade outlet used
+  elsewhere in this file) states in its own narration that Ace "has
+  bootstrapped Blogapalooza without external investment," and quotes
+  her describing herself as a "solo founder" -- this is the outlet's
+  own framing rather than a direct founder funding quote, and it is a
+  single source, so flagged as a single-dedicated-outlet case per this
+  file's usual caveat. No Philippines SEC registration record could be
+  retrieved (the registry needs a direct/paid lookup, no public search
+  API found), and no revenue, profit, or headcount figures were found
+  anywhere, so all financial-driver fields are left blank; a reported
+  ~65M peso (~$1M) campaign "media value" figure for a client is ad
+  value generated for a brand, not Blogapalooza's own revenue, and is
+  not used. First Philippines entry.
+
 - **Nadia** (Tokyo, Japan) — https://nadia-corp.co.jp — cooking-creator
   management/media company (operates the recipe media platform
   "Nadia" and manages a roster of 980+ cooking creators/food
