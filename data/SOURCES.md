@@ -624,6 +624,30 @@ to evaluate, not a funding concern.
 
 ## Software
 
+- **Nestuge** (Nigeria) — https://nestuge.com — monetization/
+  marketplace platform for digital creators, experts, and coaches
+  (creators build "nests" -- courses, masterclasses, paid communities,
+  ebooks, consulting -- with Telegram/Zoom/Google Meet integrations
+  and automated buyer/community-join follow-ups); idea conceived by
+  co-founder/CEO Nelson Eze in 2021, built 2022, officially launched
+  2023, with co-founders Ruth Okoli and Jude Enete. Techpoint Africa
+  (an established, independent Nigerian tech outlet used elsewhere in
+  this file) directly quotes the company (July 2025): "With no
+  external funding -- apart from contributions from friends and
+  family -- and a lean five-person team, Nestuge had to be creative
+  with marketing," and separately quotes Eze saying fundraising
+  "hasn't been a priority" though "not off the table" -- an explicit,
+  attributable no-institutional-funding statement. No funding round
+  found in any further search. Revenue model is commission-based
+  (3.9% local / 7.5% international payments) plus usage-based
+  automation fees, but no company-earned revenue figure was ever
+  disclosed; the widely-cited "paid out over 500 million naira
+  (~$326K) to 7,000+ active creators" figure (and a separately
+  reported ~$5-6.5M lifetime figure by 2026) is creator payout/
+  transaction volume -- explicitly NOT the company's own revenue per
+  the source itself -- so none of the financial-driver fields are
+  populated from it.
+
 - **EzyCourse** (Sylhet, Bangladesh) — https://ezycourse.com —
   course-hosting/creator-monetization SaaS platform (online courses,
   memberships, digital/physical products, coaching, communities;
@@ -1030,6 +1054,21 @@ to evaluate, not a funding concern.
   threshold is wider than those precedent cases.
 
 ### Excluded (verified funded)
+NapoleonCat (Warsaw, Poland -- social media management/automation
+platform founded 2013 by CEO Greg Berezowski) -- a Starter Story
+founder-interview profile reads like a typical self-funded indie SaaS
+story, but Crunchbase and CB Insights both confirm outside funding
+(CB Insights: $1.5M total across 2 rounds, latest a $1.5M "Corporate
+Minority" round in Nov 2021 with RTB House as investor; Latka
+separately reports an earlier $675K seed round in Sept 2018) --
+funded, not bootstrapped; another case of a Starter Story-style
+profile omitting a real funding history.
+Postoplan (Tallinn, Estonia -- automated social media/messenger
+posting platform, three co-founders incl. Alexey Bozhin) -- CB
+Insights and Nordic9/FinSMEs confirm a $1.5M seed round (led by TMT
+Investments, with YellowRockets, Startup Wise Guys, and Insta
+Ventures also named as investors across sources) closed ~Jul 2021 --
+funded, not bootstrapped.
 CreatorDB (Taiwan -- influencer database/API and AI-powered influencer-
 marketing platform, founded 2019-2021 depending on tracker) -- Taiwan
 News had described it as "completely bootstrapped" (pre-2025), but
