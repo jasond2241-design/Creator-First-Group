@@ -2082,6 +2082,29 @@ surfaces.
 
 ## Talent management
 
+- **Faved** (London, UK) — https://faved.com — creator sponsorship
+  marketplace connecting creators with brand deals (takes a
+  percentage of gross bookings rather than a SaaS subscription),
+  co-founded 2022 by CEO Stephen Titus and CTO Thushaan Rajaratnam.
+  Verified via UK Companies House: legal entity FAVED LTD (#14190566,
+  incorporated 23 Jun 2022), persons-with-significant-control filing
+  shows exactly two PSCs, both individuals -- Titus and Rajaratnam,
+  each holding >25-50% of shares/voting rights with rights to
+  appoint/remove directors -- no corporate or institutional
+  controller. A GetLatka founder interview (Aug 2026, Titus on
+  record) reports "Outside Funding: $0 (bootstrapped)," ~$50M
+  lifetime GMV processed, and the company on track for ~$1.2M net
+  revenue for the year -- below this watchlist's $5M revenue
+  threshold, but included under the sub-threshold precedent given the
+  registry-verified PSC tier (this file's strongest verification
+  tier) plus a direct, attributable founder funding statement.
+  CAUTION: do not conflate with "Fave" (no "d"), an unrelated US app
+  for superfans that raised a $2.2M seed round in 2021 per TechCrunch
+  -- this entry is specifically about Titus/Rajaratnam's London-based
+  FAVED LTD (faved.com). roster_gmv/commission_rate are left blank
+  rather than back-calculated from the lifetime GMV figure, which is
+  cumulative-since-launch, not an annual figure.
+
 - **Blogapalooza** (Taguig City, Philippines) —
   https://blogapalooza.ph — influencer marketing company (legal entity
   Blogapalooza Inc. per a Bossjob company listing), founded as an
