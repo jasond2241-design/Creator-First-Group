@@ -36,6 +36,31 @@ the provenance record for every non-obvious number in the watchlist.
 
 ## Brand/social agencies
 
+- **Sociallybuzz** (Weston, Florida) — https://sociallybuzz.com —
+  social media management/marketing agency founded 2009 by
+  Jamaica-born CEO/founder Andre Kay (moved from Kingston to South
+  Florida at 16). A Miami Herald profile (syndicated via HeraldNet,
+  Jan 2017) directly quotes Kay: "I eventually grew the company from
+  $0 to over $5 million with no outside investments" -- an explicit,
+  attributable no-funding statement, though the $5M figure reads as a
+  cumulative/lifetime sales milestone rather than annual (the same
+  piece separately cites "100 percent" revenue growth specifically in
+  2016). GetLatka independently reports "$0" outside funding raised,
+  consistent with the founder's account, but gives a current annual
+  revenue estimate of only ~$798.6K (2024) and ~6 employees (2026) --
+  a much smaller current scale than the stale 2017 cumulative figure,
+  and below this watchlist's $5M annual-revenue threshold. Added as a
+  sub-threshold case on two independent, mutually-consistent
+  no-institutional-funding signals (direct founder quote + an
+  independent data aggregator); financial-driver fields left blank
+  given the stale/ambiguous revenue data. This tool's own SEC EDGAR
+  full-text Form D search for "Sociallybuzz"/"Sociallybuzz Inc"/
+  "Sociallybuzz LLC" returns zero hits across all variants, consistent
+  with no US securities offering on record. CAUTION: distinct from
+  "SociaBuzz" (no second "l"), an unrelated Indonesian
+  creator-monetization platform that has raised a small funding round
+  -- do not conflate the two.
+
 - **Mad Influence** (Noida, India, with Mumbai + Dubai/UAE offices) —
   https://madinfluence.com — influencer marketing/creator agency founded
   2018 by CEO Gautam Madhavan; official TikTok agency partner in India,
