@@ -1399,6 +1399,36 @@ probably too small on the metric this watchlist actually requires.
 
 ## Performance marketing
 
+- **Ad Specialist** (Bonn, Germany) — https://www.adspecialist.de —
+  performance influencer marketing agency for e-commerce/D2C brands
+  (Meta Ads and TikTok Shop creator campaigns, steered by new
+  customers/CAC/ROAS rather than reach), founded 2019 by co-founders/
+  managing directors Moritz Lambrecht and Bodo Büchsenschütz (clients
+  incl. HelloFresh, Emma Matratze, Clark, Enpal per its own OMR
+  trade-press profile). Named "No. 1 fastest-growing marketing agency
+  in Germany" in the FT 1000 (Financial Times x Statista) 2024
+  ranking. No funding round, investor, or acquisition news found in
+  any search despite decent German trade-press coverage (OMR, Clutch,
+  DesignRush). Cross-checked via Northdata (a German Handelsregister/
+  commercial-register mirror): legal entity Ad Specialist GmbH
+  (Amtsgericht Bonn, HRB 31055, incorporated 11 Jun 2019); share
+  capital (Stammkapital) has remained EUR 25,000 since incorporation
+  with no recorded capital increase (Kapitalerhoehung) through 2026 --
+  a capital increase is the typical register-visible signature of
+  institutional investment in a German GmbH, so its absence across 7
+  years is a meaningful (though not conclusive) signal -- and the
+  same two founders have been the sole managing directors
+  (Geschaeftsfuehrer) since Dec 2019. The shareholder list itself
+  (Gesellschafterliste) is paywalled on Northdata and was not
+  directly viewed, so this falls short of a full registry-tier
+  PSC-style check; treated as a clean-absence-of-funding-records case
+  rather than a direct founder/press bootstrapped quote. Reported
+  "EUR 100M in managed influencer budget" (English OMR profile; the
+  German OMR profile instead gives ~EUR 50M) and "20,000+ campaigns"
+  are cumulative since 2019 founding, not an annual managed_ad_spend
+  figure, and no fee_rate was disclosed, so those model-driving
+  fields are left blank.
+
 - **Multiply** (fully remote, 13 countries, no single confirmed HQ) —
   https://multiply.marketing — creative-performance marketing agency
   for fintech and AI companies, founded 2020 by CEO Josh (Joshua)
