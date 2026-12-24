@@ -649,6 +649,28 @@ to evaluate, not a funding concern.
 
 ## Software
 
+- **Scope** (Stockholm, Sweden) — https://scopeapp.io — influencer
+  marketing/management SaaS platform (helps brands and agencies
+  discover influencers, manage campaigns, and track performance),
+  founded 2018 by co-founders Sebastian Linden and Paiame Shalalvand.
+  Two independent Nordic-startup directory/job-board sources
+  (TheHub.io, a well-known Nordic startup database, and a Hyper
+  Island job listing) both separately describe the company as
+  "bootstrapped" with "no venture capital" and "profitable early,
+  backed by our customers." Cross-checked Crunchbase/CB Insights: the
+  correct "Scope" entity (crunchbase.com/organization/scope-5d6f,
+  matched by business description) shows no usable funding data
+  (placeholder/empty financials); two other same-named "Scope"
+  companies (a Zurich content-marketing firm with a trivial $10K
+  raised, and an unrelated 2023-founded Swedish startup at scopes.se)
+  were checked and ruled out as name collisions. No independent press
+  coverage was found confirming the bootstrapped claim -- this rests
+  on two mutually-consistent directory/self-reported sources plus a
+  clean funding-database check rather than this file's stronger
+  tiers, flagged explicitly. First Sweden entry. No revenue, customer
+  count, or ARPU figures found, so all financial-driver fields are
+  left blank.
+
 - **Nestuge** (Nigeria) — https://nestuge.com — monetization/
   marketplace platform for digital creators, experts, and coaches
   (creators build "nests" -- courses, masterclasses, paid communities,
