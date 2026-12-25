@@ -327,6 +327,14 @@ the provenance record for every non-obvious number in the watchlist.
   Publer/Subscribr/Feedalpha elsewhere in this file.
 
 ### Excluded (verified funded or acquired)
+Creatory (Ho Chi Minh City, Vietnam -- influencer marketing/MCN
+agency founded by CEO Jay Jin, revenue from three streams incl.
+influencer marketing, video production, and talent) -- a Dec 2019
+Vietcetera profile reports the company had "recently bagged a new
+seven-digit [US dollar] round of funding" to grow its foothold in
+the industry; amount and investors not disclosed in available
+sources, but the round itself confirms institutional funding, not
+bootstrapping.
 Social Soup (Melbourne, Australia -- influencer/creator marketing
 agency founded 2010 by Sharyn Smith, $6.16M revenue and 32 employees
 per SmartCompany's 2018 Smart50 listing) -- in 2022 Social Soup and
@@ -648,6 +656,24 @@ statement either way was found in any source; a secondary aggregator's
 to evaluate, not a funding concern.
 
 ## Software
+
+- **SARAL** (Mumbai, India) — https://www.getsaral.com — influencer
+  marketing SaaS platform (InfluencerOS) for ecommerce/DTC brands,
+  sole founder Yash Chavan (first paying customer Dec 2022). In a
+  Sept 2023 GetLatka founder interview, when asked "So you still
+  have a 100% today?" Chavan directly confirmed "Correct," describing
+  himself as solo founder and saying he didn't want to "go to a VC
+  route." Net Influencer (citing a Medianews4U company report)
+  independently covers the company as a "bootstrapped
+  software-as-a-service startup" that surpassed $1.2M in revenue for
+  FY2023-24, quoting Chavan: "Surpassing $1 million in revenue while
+  remaining bootstrapped speaks volumes..." Added as a sub-threshold
+  case given the direct founder confirmation plus independent press
+  corroboration. Customer/revenue figures are inconsistent across
+  sources and dates (GetLatka's Sept 2023 snapshot of $34K/mo and 103
+  customers vs. the later $1.2M/year figure, and GetLatka itself
+  flags its numbers as a historical snapshot, not current) so
+  customers/arpu are left blank. First India software entry.
 
 - **Scope** (Stockholm, Sweden) — https://scopeapp.io — influencer
   marketing/management SaaS platform (helps brands and agencies
@@ -1101,6 +1127,26 @@ to evaluate, not a funding concern.
   threshold is wider than those precedent cases.
 
 ### Excluded (verified funded)
+Hotmart (Belo Horizonte, Brazil -- digital products/online course
+sales platform for creators, founded 2011 by Joao Pedro Resende and
+Mateus Bicalho) -- widely described in Brazilian press as lean/
+capital-light in its earliest days, which could read as a
+bootstrapped origin story, but the company in fact raised a $300K
+seed round from Buscape in 2011 (the year it was founded), a second
+round from Kaszek Ventures in 2013, and a R$735M (~$140M) Series C
+led by TCV with Alkeon Capital participating in March 2021 that
+pushed it past a $1B unicorn valuation -- clearly VC-funded, not
+bootstrapped, despite the "bootstrapping in Brazil" framing used in
+at least one founder podcast interview. Logging explicitly since its
+scale and creator-economy relevance make it a likely repeat
+candidate for a future run.
+Hiip (Ho Chi Minh City, Vietnam -- algorithmic influencer-matching
+platform, co-founder/CEO Phi Nguyen) -- confirmed funded across
+multiple disclosed rounds: a 2016 pre-seed from Expara and angel
+investors, a 2017 seed round led by 500 Startups and Cocoon Capital,
+and a March 2019 "seven-digit" Series A led by Vnet Capital with
+Japan Strategic Capital, Rentracks, and Vulpes Investment Management
+participating -- funded, not bootstrapped.
 NapoleonCat (Warsaw, Poland -- social media management/automation
 platform founded 2013 by CEO Greg Berezowski) -- a Starter Story
 founder-interview profile reads like a typical self-funded indie SaaS
@@ -2606,6 +2652,16 @@ Mas Land's corporate venture arm Living Lab Ventures (undisclosed
 amount) -- funded, not bootstrapped.
 
 **Inconclusive, not added (needs further diligence before re-checking):**
+Society 18 (US -- talent management agency for multicultural/
+multiethnic (Black and Latino) content creators, founded 2019 by CEO
+Pamela Zapata, ~45 creators on roster, 4 talent managers) --
+multiple independent outlets (TheWrap, Entreprenista, Success, Net
+Influencer) cover the company's growth and Zapata's self-reported
+"$1M+ revenue within its first full year" figure, but none addresses
+funding status one way or the other -- no bootstrapped claim and no
+funding-round evidence found either way. Left out purely for lack of
+any funding-status signal; worth re-checking if a founder interview
+surfaces that specifically addresses financing.
 Bloggers Delight (Copenhagen, Denmark -- influencer network/agency,
 "Denmark's largest network of bloggers," founded 2011 by Henrik
 Aamand Akselbo, confirmed active via Danish CVR registry #33582609,
