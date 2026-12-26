@@ -327,14 +327,6 @@ the provenance record for every non-obvious number in the watchlist.
   Publer/Subscribr/Feedalpha elsewhere in this file.
 
 ### Excluded (verified funded or acquired)
-Creatory (Ho Chi Minh City, Vietnam -- influencer marketing/MCN
-agency founded by CEO Jay Jin, revenue from three streams incl.
-influencer marketing, video production, and talent) -- a Dec 2019
-Vietcetera profile reports the company had "recently bagged a new
-seven-digit [US dollar] round of funding" to grow its foothold in
-the industry; amount and investors not disclosed in available
-sources, but the round itself confirms institutional funding, not
-bootstrapping.
 Social Soup (Melbourne, Australia -- influencer/creator marketing
 agency founded 2010 by Sharyn Smith, $6.16M revenue and 32 employees
 per SmartCompany's 2018 Smart50 listing) -- in 2022 Social Soup and
@@ -1923,6 +1915,14 @@ tech-innovation foundation) as investor, and headcount (~3) and revenue
 regardless -- small, likely-funded, and effectively defunct-scale.
 
 ### Excluded (verified funded or acquired)
+Hepmil Media Group / Hepmil Philippines (Singapore, with a
+Philippines creator-network arm offering guaranteed-performance
+tiering) -- confirmed funded across multiple rounds: a SGD1.3M
+pre-Series A angel round in 2017, then the company's "first
+fund-raise from institutional investors," a US$10M Series A in Nov
+2021 led by Quest Ventures, Pavilion Capital, and Bent Pixels. In
+Oct 2025 the company was acquired by Publicis Groupe -- funded and
+since acquired, not bootstrapped.
 MobAvenue (India -- madtech/ad-tech agency and DSP/SSP platform,
 founded 2017 by Tejas Rathod and Kunal Kothari, Ishank Joshi joined as
 CEO/cofounder 2020) -- multiple sources (the company's own About page,
@@ -2510,6 +2510,14 @@ surfaces.
   so left blank rather than guessed.
 
 ### Excluded (verified funded, acquired, or wrong category)
+Soy Olivia / SO Media Group (Madrid, Spain -- pioneer influencer
+representation agency, founded 2015 by married co-founders Daniela
+Rodriguez and Javier Garcia-Gallo, with Eduardo Garcia Alier; clients
+incl. the Pombo sisters) -- a 2022 Capital Riesgo press release
+confirms investment fund Nazca Capital took a stake in the company
+that year, after which it expanded into a GenZ/entertainment-focused
+division and rebranded as SO Media Group (reported revenue ~EUR16-18M
+in 2023/2024) -- funded since 2022, not bootstrapped.
 X10 Media (Singapore -- influencer-marketing/talent agency founded 2016
 by Sky Lim, starting with S$20,000 capital and grown to seven-figure
 revenue per a Yahoo/Malaysia profile) -- marketing-interactive.com
@@ -2652,6 +2660,21 @@ Mas Land's corporate venture arm Living Lab Ventures (undisclosed
 amount) -- funded, not bootstrapped.
 
 **Inconclusive, not added (needs further diligence before re-checking):**
+Apollo Endeavor (Nigeria -- revenue-sharing partnership/support
+service for content creators, founded by Oladapo "OJ" Adewunmi,
+supports 500+ creators incl. Mark Angel Comedy and other early
+Nigerian YouTube/Facebook talent, ran a "clandestine" early Facebook
+monetization vetting partnership before Nigeria was officially
+eligible) -- a Feb 2026 BusinessDay interview has Adewunmi say "We
+self-funded to bring participants from DRC, Ghana, Kenya, South
+Africa, and beyond" for the company's African Creators Summit event,
+but that statement is explicitly scoped to the summit's travel costs,
+not a company-wide bootstrapped/no-investor claim -- no funding
+round was found, but no clear no-funding statement either. A second
+candidate source (Guardian NG's profile) returned HTTP 403 and
+couldn't be read. Left out for lack of a clear company-level funding
+signal; worth re-checking if the Guardian profile becomes readable or
+a clearer founder statement surfaces.
 Society 18 (US -- talent management agency for multicultural/
 multiethnic (Black and Latino) content creators, founded 2019 by CEO
 Pamela Zapata, ~45 creators on roster, 4 talent managers) --
