@@ -1119,6 +1119,24 @@ to evaluate, not a funding concern.
   threshold is wider than those precedent cases.
 
 ### Excluded (verified funded)
+Lafluence (Prague, Czech Republic -- influencer marketing marketplace/
+database/campaign-reporting platform, founded 2017 by CEO Peter
+Varga, "the largest online platform of its kind in the Czech
+Republic and Slovakia") -- GetLatka's profile gives no founder
+interview and doesn't label it bootstrapped (a revenue estimate only,
+$3.5M), but a May 2022 cc.cz/CzechCrunch article directly quotes
+Varga describing a 20M CZK angel round (first tranche paid about two
+years earlier) from the Venture Club investor group, with backers
+incl. Josef Matejka's Nextech Ventures, startup studio TopMonks,
+Petr Sadilek, Ludek Motycka, and Jiri Fabian -- funded, not
+bootstrapped.
+Uplodio (Athens, Greece -- AI-powered influencer marketing automation
+platform, "Amy" AI agent for influencer discovery, founded 2023 by a
+team of then-20-year-old students incl. Konstantinos Lampropoulos and
+Alexios Vasileiou; clients incl. SKYexpress, e-food, KFC) -- an AUEB
+incubator case study confirms a $158,000 pre-seed round closed Dec
+2024, led by Genesis Ventures with angel participation -- funded,
+not bootstrapped.
 Hotmart (Belo Horizonte, Brazil -- digital products/online course
 sales platform for creators, founded 2011 by Joao Pedro Resende and
 Mateus Bicalho) -- widely described in Brazilian press as lean/
