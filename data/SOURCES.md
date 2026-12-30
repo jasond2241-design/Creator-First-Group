@@ -1119,6 +1119,21 @@ to evaluate, not a funding concern.
   threshold is wider than those precedent cases.
 
 ### Excluded (verified funded)
+Social Square (Dhaka, Bangladesh -- AI influencer-marketing platform
+that runs campaigns with hundreds of micro-creators via WhatsApp,
+CPM-based pricing, founder/CEO Mehedi Mahmood/Mehedi Al Mahmud) --
+TBS News (The Business Standard) directly reports the company "is
+generating revenue and has secured external investment," though the
+founder declined to disclose the amount or name investors -- funded,
+not bootstrapped (amount/investor undisclosed, but the fact of
+outside investment is confirmed by a named founder quote).
+Hiperfy (Brazil -- influencer/brand "match" marketplace, founded by
+Guilherme Brunhole, former CEO of UAUBox/beautytech) -- VCBacked
+aggregator lists ~US$400K total raised, latest round a pre-seed
+announced Feb 2023, with named investors 4equity/Media Ventures,
+Diego Barreto, and Marco Tulio Kehdi; a Startups.com.br launch piece
+also says the company intended a further raise -- funded, not
+bootstrapped.
 Lafluence (Prague, Czech Republic -- influencer marketing marketplace/
 database/campaign-reporting platform, founded 2017 by CEO Peter
 Varga, "the largest online platform of its kind in the Czech
