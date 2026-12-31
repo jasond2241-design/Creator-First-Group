@@ -423,6 +423,25 @@ SeedBlink (2020) and a later EUR175K bridge round from ROCA X and
 Netopia Ventures -- funded, not bootstrapped.
 
 **Inconclusive, not added (needs further diligence before re-checking):**
+Mad Influence / Dutch Vibrations Solutions Pvt Ltd (Noida, India --
+influencer-marketing agency founded 2018 by Gautam Madhavan, agency-
+commission/ad-fee model, 60-employee fact sheet in a 2022 Storyboard18
+feature and later ~36 employees per Inc42, FY25 revenue ~INR24 Cr+ per
+Inc42; also runs a Dubai/MENA office opened 2021/2022) -- press
+(YourStory, Storyboard18) and Tracxn both describe/label it
+"bootstrapped"/"unfunded," and Madhavan is quoted as saying the
+company is "completely bootstrapped," with early capital described as
+a Rs 1 lakh loan from friends and family -- but Inc42's own cap-table
+page (sourced from Indian regulatory filings, last filing 30 Mar 2021)
+shows "investors collectively hold 41.7% equity" across "7 funding
+events," alongside two other named individual shareholders besides
+Madhavan (Sethumadhavan Sudharani, Manav Mehra) -- an internal
+contradiction within the same database (labelled "Bootstrapped" in
+one field, "41.7% investor-held" in another) that leaves it unclear
+whether that 41.7% reflects genuine institutional/angel investment or
+family/co-founder shareholding mislabeled as "investors" -- too
+conflicting to add either way without resolving the cap-table detail
+against an actual MCA/ROC filing.
 Flock Indonesia (Jakarta -- independent creative agency founded 2016
 by Ivan Hady Wibowo after leaving JWT Jakarta, now the holding company
 for a group incl. Maleo (social), Kokako (production), and OU Design
@@ -1119,6 +1138,11 @@ to evaluate, not a funding concern.
   threshold is wider than those precedent cases.
 
 ### Excluded (verified funded)
+Post for Rent (Budapest, Hungary -- influencer-marketing marketplace/
+management platform, co-founded 2015/2016 by Gergo "Gary" Csiszar,
+10,000+ campaigns managed per G2) -- CB Insights lists its latest
+funding round as VC-backed with Hiventures (the Hungarian state-
+backed venture fund) as an investor -- funded, not bootstrapped.
 Social Square (Dhaka, Bangladesh -- AI influencer-marketing platform
 that runs campaigns with hundreds of micro-creators via WhatsApp,
 CPM-based pricing, founder/CEO Mehedi Mahmood/Mehedi Al Mahmud) --
