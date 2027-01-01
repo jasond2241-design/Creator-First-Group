@@ -2717,6 +2717,28 @@ Mas Land's corporate venture arm Living Lab Ventures (undisclosed
 amount) -- funded, not bootstrapped.
 
 **Inconclusive, not added (needs further diligence before re-checking):**
+MonRae Management Ltd (Gerrards Cross, UK -- talent management/
+production company founded April/Feb 2021 by former Gleam Futures
+and Endemol Shine talent managers Bronagh Monahan and Elspeth Rae;
+roster incl. major creators DanTDM (26.8M YouTube subscribers) and
+TommyInnit (50M+ across channels); spawned a sister company, MonRae
+Productions Ltd, after a Sky Kids TV deal) -- UK Companies House
+gives the cleanest possible ownership signal: exactly 2 PSCs, both
+named individuals (Monahan and Rae, each 25-50% of shares/voting
+rights), no corporate or institutional controller, company number
+13210524. BUT every annual accounts filing since incorporation
+(2022 through the latest, Sep 2026) is filed under the "micro-entity"
+regime, which requires turnover under GBP632,000/year -- a strong
+signal the company itself books well under this watchlist's $5M
+threshold despite managing mega-creators (the underlying creators'
+own revenue doesn't flow through the management company as agency
+revenue). No revenue or headcount figure found anywhere in press
+(a 2023 corq.studio two-years-in interview with Monahan gives no
+financials). Left out on revenue grounds -- unlike other sub-
+threshold additions (Vidovo, EzyCourse, Faved), there is no specific
+disclosed figure to anchor an inclusion decision on, only an
+accounting-regime-based upper bound that points toward "too small,"
+not a number to cite.
 Apollo Endeavor (Nigeria -- revenue-sharing partnership/support
 service for content creators, founded by Oladapo "OJ" Adewunmi,
 supports 500+ creators incl. Mark Angel Comedy and other early
