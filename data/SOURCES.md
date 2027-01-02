@@ -894,6 +894,29 @@ to evaluate, not a funding concern.
 - **Ghost** — https://ghost.org — nonprofit Ghost Foundation, funded via
   2013 Kickstarter after 2x YC rejection; crossed $10M ARR per founder —
   https://x.com/JohnONolan/status/2029195753428758756
+- **Buttondown** (Seattle, US) — https://buttondown.com — newsletter/
+  email-list SaaS for independent writers/creators, founded 2017 by
+  Justin Duke (ex-Stripe) as a side project. SEC EDGAR full-text Form D
+  search for "Buttondown"/"Buttondown Inc"/"Buttondown LLC" returns
+  zero hits. The Open Source Pledge's profile of the company, written
+  by veteran tech journalist Greg Kumparak (July 2025), states the
+  team "has grown to a half-dozen-or-so full time employees, but they
+  still haven't raised venture capital -- and not for lack of outside
+  interest" — https://opensourcepledge.com/blog/story-of-buttondown/
+  — an explicit, named-journalist no-VC claim, stronger than a bare
+  aggregator label. Duke has separately described the business as
+  "fully bootstrapped, profitable" at roughly $1M ARR in Indie Hackers/
+  Indie Bites podcast interviews — https://www.indiehackers.com/post/eL15KZvm2ax20BtiM5i8
+  — broadly consistent with an earlier $75K/month ($900K annualized)
+  figure via Starter Story — https://www.starterstory.com/stories/buttondown
+  — Buttondown's own 2026 year-in-review cites 20,000+ users and 50M+
+  emails sent but no revenue figure — https://buttondown.com/blog/2026
+  — Revenue (~$1M ARR) is below this watchlist's $5M threshold;
+  included on the sub-threshold-inclusion precedent (Vidovo, EzyCourse,
+  Faved) given the named-journalist no-VC statement plus the clean
+  EDGAR result. No legal entity name or current HQ confirmed beyond
+  Duke's Seattle origin story, so this is not registry-verified like
+  the UK PSC-tier entries -- financial-driver fields left blank.
 - **Kunfupay** (Murcia, Spain, Delaware-incorporated) — https://www.kunfupay.com
   — founded 2022 by Ruben Romero; press quote: "ha crecido... de forma
   completamente organica, sin recurrir a financiacion externa" —
